@@ -48,6 +48,11 @@ def create_server():
             return f"Ahoy, {name}!"
         else:
             return f"Hello, {name}!"
+        
+    # Add a tool
+    @server.tool()
+    def multiply(a: float, b: float) -> str:
+        return a * b
 
     # Add a resource
     @server.resource("history://hello-world")
